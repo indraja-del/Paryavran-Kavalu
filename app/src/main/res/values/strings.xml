@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ParyavaranKavalu</string>
+
+    <string name="new_report">New Report</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="location_text">Location will appear here</string>
+</resources>

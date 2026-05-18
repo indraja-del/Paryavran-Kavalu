@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- PERMISSIONS -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.ParyavaranKavalu">
+
+        <!-- 🚀 LAUNCHER (APP START) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+        <!-- MAIN SCREEN -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"/>
+
+        <!-- REPORT SCREEN -->
+        <activity
+            android:name=".ReportActivity"
+            android:exported="true"/>
+
+        <!-- ADMIN LOGIN -->
+        <activity
+            android:name=".AdminAuthActivity"
+            android:exported="true"/>
+
+        <!-- ADMIN DASHBOARD -->
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="true"/>
+
+        <!-- OPTIONAL REPORT LIST -->
+        <activity
+            android:name=".ReportListActivity"
+            android:exported="true"/>
+
+        <!-- GOOGLE MAPS API KEY -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBn9HY8mVcWThxbn3rjWQ02b6PmI6rq91c"/>
+
+    </application>
+
+</manifest>

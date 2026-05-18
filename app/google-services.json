@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557225694528",
+    "project_id": "paryavarankavalu-8757c",
+    "storage_bucket": "paryavarankavalu-8757c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557225694528:android:974f7fe26fa2726fb816a5",
+        "android_client_info": {
+          "package_name": "com.example.paryavarankavalu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4Eg-p76RkztqKgdToDrpBZDp_cCK84so"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
